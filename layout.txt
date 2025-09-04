@@ -1,0 +1,26 @@
+inputs
+-course unit
+-grade
+
+
+A = 5
+B = 4
+C = 3
+D = 2
+E = 1
+F = 0
+
+Total point of a course = credit unit of the course * grade point of the course
+
+total points of a course(for all courses) / total course unit = GPA
+
+function calculateCgpa(course unit, grade){
+    // Convert input to number and validate
+    const numericalUnit = Number(course unit);
+    // Check if input is valid
+    if (isNaN(numericalUnit) || numericalUnit < 0 || numericalUnit > 100) {
+        return 'Invalid course unit';
+
+    const totalPoint = course unit * 
+
+}
